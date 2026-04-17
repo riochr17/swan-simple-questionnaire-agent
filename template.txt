@@ -1,0 +1,9 @@
+
+  [Agent]
+
+  1.Knowledge Preparation
+  2.Greetings
+  3.Main loop (main user interaction): Gather all data and exit
+    3.A. Check if data complete
+    3.A.1: If has complete: process data and exit
+    3.A.2: If not complete: gather more data
